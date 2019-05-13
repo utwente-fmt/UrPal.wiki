@@ -5,6 +5,6 @@ UrPal/
 ├── parser/  
 │   ├── nl.utwente.ewi.fmt.uppaalsmc.parser/ (Eclipse EMF project)  
 │   └── UppaalEMF/ (collection of EMF projects)  
-└── plugin/ (Uppaal plugin  
+└── plugin/ (Uppaal plugin)
 ```
 
