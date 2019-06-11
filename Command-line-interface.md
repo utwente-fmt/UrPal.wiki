@@ -24,3 +24,14 @@ Example:
 ```
 java -jar UrPal.jar --output output.csv --checks deadlock,locations,invariant model.xml
 ```
+
+## Output
+
+The output of the CLI contains the _quality_ of the model according to each check, expressed by a number between 0 (bad model) and 1 (good model):
+```
+deadlock, 1.0
+locations, 1.0
+edges, 0.8461538461538461
+invariant, 0.0
+declarations, 0.9583333333333334
+```
