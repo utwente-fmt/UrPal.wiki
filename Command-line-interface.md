@@ -1,0 +1,21 @@
+The command line interface allows one to run the sanity checker without having to run Uppaal itself.  
+It is required to have Uppaal installed somewhere though.  
+Uppaal must be findable by one of the following methods:
+* Uppaal.jar is located in the parent directory of the sanity checker, which is the case if the UrPal is installed in the plugins directory.
+* The UPPAAL_ROOT environment variable is set according to the readme.  
+  
+## Usage
+
+```
+Usage: application [OPTIONS] INPUT
+
+Options:
+  --output PATH                    Output results file
+  --checks [deadlock|locations|edges|invariant|declarations]
+                                   Selected checks, comma separated. Run all
+                                   if absent.
+  -h, --help                       Show this message and exit
+
+Arguments:
+  INPUT  Input Uppaal model
+```
