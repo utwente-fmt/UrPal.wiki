@@ -35,3 +35,5 @@ edges, 0.8461538461538461
 invariant, 0.0
 declarations, 0.9583333333333334
 ```
+For any value >0 and <1, the value represents the fraction of visited edges/locations or the used declarations.  
+Exceptions or timeouts (default 15s) yield a quality of -1.0
