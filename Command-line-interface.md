@@ -19,3 +19,8 @@ Options:
 Arguments:
   INPUT  Input Uppaal model
 ```
+
+Example:  
+```
+java -jar UrPal.jar --output output.csv --checks deadlock,locations,invariant model.xml
+```
